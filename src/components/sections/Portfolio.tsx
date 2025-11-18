@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink, Github, Hourglass } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import React from 'react';
 
@@ -106,9 +106,18 @@ const ProjectCard = ({ project }: { project: Project }) => {
   );
 };
 
+const ComingSoonCard = () => (
+    <Card className="flex flex-col overflow-hidden items-center justify-center text-center p-6 bg-secondary/20 border-dashed">
+        <Hourglass className="h-12 w-12 text-muted-foreground mb-4"/>
+        <h3 className="text-lg font-semibold text-foreground">More Projects Coming Soon</h3>
+        <p className="text-sm text-muted-foreground mt-2">I'm always working on something new. Check back later!</p>
+    </Card>
+)
+
 const ProjectGrid = ({ projects }: { projects: Project[] }) => (
   <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
     {projects.map((project) => <ProjectCard key={project.id} project={project} />)}
+    <ComingSoonCard />
   </div>
 );
 

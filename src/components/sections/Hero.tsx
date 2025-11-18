@@ -11,6 +11,22 @@ export default function Hero() {
        <div className="absolute inset-0 -z-10 bg-dot-slate-300 [mask-image:radial-gradient(100%_100%_at_top_right,white,transparent)]"></div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
+           <div className="flex justify-center">
+            {profileImage && (
+              <div className="relative">
+                <div className="absolute -inset-2 bg-gradient-to-r from-primary to-secondary rounded-full blur-xl opacity-50"></div>
+                <Image
+                  src={profileImage.imageUrl}
+                  alt={profileImage.description}
+                  data-ai-hint={profileImage.imageHint}
+                  width={320}
+                  height={320}
+                  className="relative rounded-full object-cover border-4 border-card shadow-2xl"
+                  priority
+                />
+              </div>
+            )}
+          </div>
           <div className="text-center lg:text-left">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter text-foreground">
               Abdullah Al Jubair Prince
@@ -29,22 +45,6 @@ export default function Hero() {
                 <Link href="#contact">Contact Me</Link>
               </Button>
             </div>
-          </div>
-          <div className="flex justify-center">
-            {profileImage && (
-              <div className="relative">
-                <div className="absolute -inset-2 bg-gradient-to-r from-primary to-secondary rounded-full blur-xl opacity-50"></div>
-                <Image
-                  src={profileImage.imageUrl}
-                  alt={profileImage.description}
-                  data-ai-hint={profileImage.imageHint}
-                  width={320}
-                  height={320}
-                  className="relative rounded-full object-cover border-4 border-card shadow-2xl"
-                  priority
-                />
-              </div>
-            )}
           </div>
         </div>
       </div>

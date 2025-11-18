@@ -73,18 +73,14 @@ export default function Experience() {
         </div>
         <div className="relative">
           <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-0.5 bg-border hidden md:block" aria-hidden="true"></div>
-          <div className="space-y-12">
+          <div className="space-y-8">
             {experiences.map((exp, index) => (
-              <div key={exp.id} className="grid md:grid-cols-2 gap-0 items-start">
-                <div className={`flex flex-col ${index % 2 === 0 ? 'md:order-1 md:items-end md:text-right pr-8' : 'md:order-2 md:items-start pl-8'}`}>
+              <div key={exp.id} className="grid md:grid-cols-2 gap-8 items-start">
+                <div className={`flex flex-col ${index % 2 === 0 ? 'md:order-1 md:items-end md:text-right' : 'md:order-2 md:items-start'}`}>
                   <p className="font-semibold text-primary">{exp.period}</p>
                   <p className="text-muted-foreground">{exp.location}</p>
                 </div>
                 <div className={`relative ${index % 2 === 0 ? 'md:order-2' : 'md:order-1'}`}>
-                  <div 
-                    className="hidden md:block absolute top-1.5 w-3 h-3 bg-primary rounded-full left-1/2 -translate-x-1/2" 
-                    aria-hidden="true" 
-                  ></div>
                   <Card className="overflow-hidden">
                     <CardHeader>
                       <CardTitle>{exp.role} - {exp.company}</CardTitle>

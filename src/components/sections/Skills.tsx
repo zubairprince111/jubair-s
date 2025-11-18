@@ -3,10 +3,10 @@ import { BrainCircuit, Video, PencilRuler, Users, Handshake, Briefcase } from "l
 
 const skillCategories = [
   {
-    title: "AI & Research",
-    icon: <BrainCircuit className="h-8 w-8 text-primary" />,
-    description: "Exploring machine learning, deep learning, and data analysis.",
-    skills: ["Python", "TensorFlow", "PyTorch", "Data Modeling", "Research Methodologies"],
+    title: "Professional Skills",
+    icon: <Briefcase className="h-8 w-8 text-primary" />,
+    description: "Core competencies that drive success in any professional environment.",
+    skills: ["Leadership", "Team Management", "Public Speaking", "Communication", "Problem-Solving"],
   },
   {
     title: "Video Editing",
@@ -32,11 +32,11 @@ const skillCategories = [
     description: "Leading initiatives for social impact and community empowerment.",
     skills: ["Project Management", "Fundraising", "Community Outreach", "Volunteer Coordination", "Advocacy"],
   },
-   {
-    title: "Professional Skills",
-    icon: <Briefcase className="h-8 w-8 text-primary" />,
-    description: "Core competencies that drive success in any professional environment.",
-    skills: ["Leadership", "Team Management", "Public Speaking", "Communication", "Problem-Solving"],
+  {
+    title: "AI & Research",
+    icon: <BrainCircuit className="h-8 w-8 text-primary" />,
+    description: "Exploring machine learning, deep learning, and data analysis.",
+    skills: ["Python", "TensorFlow", "PyTorch", "Data Modeling", "Research Methodologies"],
   },
 ];
 

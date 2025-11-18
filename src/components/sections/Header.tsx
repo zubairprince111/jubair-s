@@ -35,7 +35,7 @@ export default function Header() {
             </Button>
           ))}
           <Button asChild>
-            <a href="/cv.pdf" download>
+            <a href="https://drive.google.com/uc?export=download&id=1KJlLz04q52NANe7BhM8ablxLYUjutHbi" target="_blank" rel="noopener noreferrer">
               <Download className="mr-2 h-4 w-4" />
               Download CV
             </a>
@@ -59,7 +59,7 @@ export default function Header() {
                   </Button>
                 ))}
                 <Button asChild>
-                  <a href="/cv.pdf" download>
+                  <a href="https://drive.google.com/uc?export=download&id=1KJlLz04q52NANe7BhM8ablxLYUjutHbi" target="_blank" rel="noopener noreferrer">
                     <Download className="mr-2 h-4 w-4" />
                     Download CV
                   </a>

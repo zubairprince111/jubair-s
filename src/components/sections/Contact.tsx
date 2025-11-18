@@ -126,7 +126,7 @@ export default function Contact() {
                 You can also reach me directly or connect on social media:
               </p>
               <Button variant="link" asChild className="text-lg px-0 h-auto py-2">
-                <a href="mailto:aa.jubairprince@gmail.com">aa.jubairprince@gmail.com</a>
+                <a href="mailto:jubairprince.cse@gmail.com">jubairprince.cse@gmail.com</a>
               </Button>
             </div>
             <div className="flex justify-center md:justify-start space-x-4">

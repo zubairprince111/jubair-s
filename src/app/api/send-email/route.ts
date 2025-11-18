@@ -3,7 +3,8 @@ import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { z } from 'zod';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+const resendApiKey = process.env.RESEND_API_KEY;
+const yourEmail = process.env.YOUR_EMAIL;
 
 const emailSchema = z.object({
   name: z.string().min(2),
@@ -12,9 +13,17 @@ const emailSchema = z.object({
   message: z.string().min(10),
 });
 
-const YOUR_EMAIL = process.env.YOUR_EMAIL || 'jubairprince.cse@gmail.com';
-
 export async function POST(request: Request) {
+  if (!resendApiKey || !yourEmail) {
+    console.error('Missing environment variables: RESEND_API_KEY or YOUR_EMAIL');
+    return NextResponse.json(
+      { message: 'Server configuration error. Unable to send email.' },
+      { status: 500 }
+    );
+  }
+  
+  const resend = new Resend(resendApiKey);
+
   try {
     const body = await request.json();
     const parsed = emailSchema.safeParse(body);
@@ -27,7 +36,7 @@ export async function POST(request: Request) {
 
     const { data, error } = await resend.emails.send({
       from: 'Portfolio Contact Form <onboarding@resend.dev>', // This must be a verified domain on Resend. 'onboarding@resend.dev' is for testing.
-      to: [YOUR_EMAIL],
+      to: [yourEmail],
       subject: `New Portfolio Message from ${name}`,
       reply_to: email,
       html: `

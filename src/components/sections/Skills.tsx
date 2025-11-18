@@ -1,3 +1,4 @@
+import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { BrainCircuit, Video, PencilRuler, Users, Handshake, Briefcase } from "lucide-react";
 
@@ -59,13 +60,13 @@ export default function Skills() {
                 {category.icon}
                 <CardTitle className="mt-4">{category.title}</CardTitle>
               </CardHeader>
-              <CardContent className="flex-grow">
-                <p className="text-muted-foreground mb-4">{category.description}</p>
-                <ul className="space-y-2 text-sm text-foreground/90">
+              <CardContent className="flex-grow flex flex-col">
+                <p className="text-muted-foreground mb-4 flex-grow">{category.description}</p>
+                <div className="flex flex-wrap gap-2 justify-center">
                   {category.skills.map((skill) => (
-                    <li key={skill}>{skill}</li>
+                    <Badge key={skill} variant="secondary" className="text-sm">{skill}</Badge>
                   ))}
-                </ul>
+                </div>
               </CardContent>
             </Card>
           ))}

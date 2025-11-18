@@ -60,7 +60,7 @@ export default function Experience() {
           <div className="space-y-12">
             {experiences.map((exp, index) => (
               <div key={exp.id} className="grid md:grid-cols-2 gap-8 items-start">
-                <div className={`md:text-right ${index % 2 === 0 ? 'md:order-1' : 'md:order-2'}`}>
+                <div className={`md:text-right ${index % 2 === 0 ? 'md:order-1 pr-8' : 'md:order-2 pl-8'}`}>
                   <p className="font-semibold text-primary">{exp.period}</p>
                   <p className="text-muted-foreground">{exp.location}</p>
                 </div>
@@ -69,8 +69,8 @@ export default function Experience() {
                     className="hidden md:block absolute top-1.5 w-3 h-3 bg-primary rounded-full" 
                     aria-hidden="true" 
                     style={{ 
-                      left: index % 2 === 0 ? '-1.75rem' : 'auto',
-                      right: index % 2 !== 0 ? '-1.75rem' : 'auto',
+                      left: index % 2 === 0 ? '-2rem' : 'auto',
+                      right: index % 2 !== 0 ? '-2rem' : 'auto',
                       transform: 'translateX(-50%)'
                     }}
                   ></div>

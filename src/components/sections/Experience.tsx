@@ -61,8 +61,8 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="bg-secondary/5">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+    <section id="experience" className="py-20 lg:py-32 bg-background">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
             Work Experience
@@ -80,7 +80,7 @@ export default function Experience() {
                    <p className="text-xs text-muted-foreground">{exp.period} &middot; {exp.location}</p>
                 </CardHeader>
                 <CardContent className="flex-grow">
-                  <CardDescription>{exp.description}</CardDescription>
+                  <p className="text-sm text-foreground/80">{exp.description}</p>
                 </CardContent>
               </Card>
             ))}

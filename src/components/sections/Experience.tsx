@@ -77,19 +77,20 @@ export default function Experience() {
             {experiences.map((exp, index) => (
               <div
                 key={exp.id}
-                className={`relative flex items-start ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
+                className={`relative flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
               >
                 <div className={`flex-1 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'}`}>
                   <div className={`text-center ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
-                    <h3 className="text-xl font-bold text-foreground">{exp.role}</h3>
-                    <p className="font-semibold text-primary">{exp.company}</p>
                     <p className="text-sm text-muted-foreground mt-1">{exp.period}</p>
                     <p className="text-sm text-muted-foreground">{exp.location}</p>
                   </div>
                 </div>
+                 <div className="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-background"></div>
                 <div className="flex-1">
                   <div className={`p-6 rounded-lg border bg-card shadow-sm`}>
-                    <p className="text-sm text-card-foreground/80">{exp.description}</p>
+                    <h3 className="text-xl font-bold text-foreground">{exp.role}</h3>
+                    <p className="font-semibold text-primary">{exp.company}</p>
+                    <p className="mt-2 text-sm text-card-foreground/80">{exp.description}</p>
                   </div>
                 </div>
               </div>

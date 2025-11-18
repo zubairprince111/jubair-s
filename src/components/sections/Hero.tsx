@@ -26,10 +26,10 @@ export default function Hero() {
             Abdullah Al Jubair Prince
           </h1>
           <p className="mt-3 text-xl text-muted-foreground">
-            Full Stack Software Engineer
+            Aspiring AI Researcher, Video Editor, and Content Developer
           </p>
           <p className="mt-6 text-lg text-foreground/80">
-            I am a skilled full-stack software engineer with expertise in front-end and back-end development. With experience in various programming languages and frameworks, I build robust and scalable web applications. My goal is to create efficient and user-friendly solutions that solve real-world problems.
+            I’m a tech-enthusiast with a strong foundation in Computer Science and Engineering and hands-on experience in content development, customer service and digital media. With a background in storytelling, video editing, public speaking and programming, I thrive at the intersection of creativity and technology.
           </p>
         </div>
       </div>

@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
   title: 'Abdullah Al Jubair Prince | Portfolio',
-  description: 'Full Stack Software Engineer Portfolio',
+  description: 'Aspiring AI Researcher | Video Editor | Content Developer',
 };
 
 export default function RootLayout({

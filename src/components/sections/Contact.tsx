@@ -9,11 +9,11 @@ export default function Contact() {
           Get in touch
         </h2>
         <p className="mt-4 text-lg text-muted-foreground">
-          Feel free to reach out for collaborations or just a friendly chat.
+          Let’s connect if you’re looking for someone who combines technical skill with a creative mindset!
         </p>
         <div className="mt-8">
           <Button size="lg" asChild>
-            <a href="mailto:princejubair@gmail.com">princejubair@gmail.com</a>
+            <a href="mailto:aa.jubairprince@gmail.com">aa.jubairprince@gmail.com</a>
           </Button>
         </div>
         <div className="mt-8 flex justify-center space-x-4">
@@ -23,7 +23,7 @@ export default function Contact() {
             </a>
           </Button>
           <Button variant="ghost" size="icon" asChild>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/aajubairprincee" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <Linkedin className="h-6 w-6" />
             </a>
           </Button>

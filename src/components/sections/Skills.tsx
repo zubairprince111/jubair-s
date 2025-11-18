@@ -1,16 +1,16 @@
 import { Badge } from "@/components/ui/badge";
 
 const skills = [
-  "Python",
-  "JavaScript",
-  "React",
-  "Node.js",
-  "Express.js",
-  "MongoDB",
-  "SQL",
-  "Docker",
+  "Leadership",
+  "Team Management",
+  "Teamwork",
+  "Content Development",
+  "Video Editing",
+  "Public Speaking",
+  "Programming",
+  "Web Designing",
+  "Microsoft Office",
   "Git",
-  "HTML/CSS",
 ];
 
 export default function Skills() {

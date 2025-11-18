@@ -7,21 +7,21 @@ import { ExternalLink, Code2 } from 'lucide-react';
 
 const projects = [
   {
-    id: "project1",
+    id: "experience1",
     title: "Pneumonia Detection from Chest X-ray Images",
     description: "Developed a deep learning model to detect pneumonia from chest X-ray images. The model achieved high accuracy and was deployed as a web application.",
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    id: "project2",
+    id: "experience2",
     title: "Real-Time Face Recognition System",
     description: "Built a real-time face recognition system using OpenCV and deep learning. The system can identify and track faces in a live video stream.",
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    id: "project3",
+    id: "experience3",
     title: "Personal Portfolio Website",
     description: "Designed and developed a personal portfolio website to showcase my skills and projects. The website is fully responsive and built with modern web technologies.",
     liveUrl: "#",

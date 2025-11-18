@@ -7,7 +7,7 @@ export default function About() {
             About Me
           </h2>
           <p className="mt-6 text-lg leading-8 text-foreground/80">
-            My journey in software engineering has been driven by a passion for technology and problem-solving. I have honed my skills in various domains, from developing intuitive user interfaces to designing complex server-side architectures. I am always eager to learn new technologies and take on challenging projects that push my abilities.
+            Over the years, I’ve contributed to several dynamic teams ranging from startups to international companies, where I’ve developed skills in communication, sales, content creation and software tools. As a co-founder of a nonprofit and a content developer, I bring initiative, leadership, and a passion for impactful work. I’m currently pursuing my B.Sc. in CSE at IUBAT, aiming to blend technical knowledge with real-world application. I’m open to opportunities in tech, media, and innovation where I can continue to grow and add value.
           </p>
         </div>
       </div>

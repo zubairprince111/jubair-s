@@ -65,8 +65,15 @@ export default function Experience() {
                   <p className="text-muted-foreground">{exp.location}</p>
                 </div>
                 <div className={`relative ${index % 2 === 0 ? 'md:order-2' : 'md:order-1'}`}>
-                  <div className="hidden md:block absolute -left-4 top-1.5 w-3 h-3 bg-primary rounded-full" aria-hidden="true" style={{ transform: 'translateX(-50%)' }}></div>
-                  <div className="hidden md:block absolute -right-[calc(50%_+_1.75rem)] top-1.5 w-3 h-3 bg-primary rounded-full" aria-hidden="true" style={{ transform: 'translateX(50%)' }}></div>
+                  <div 
+                    className="hidden md:block absolute top-1.5 w-3 h-3 bg-primary rounded-full" 
+                    aria-hidden="true" 
+                    style={{ 
+                      left: index % 2 === 0 ? '-1.75rem' : 'auto',
+                      right: index % 2 !== 0 ? '-1.75rem' : 'auto',
+                      transform: 'translateX(-50%)'
+                    }}
+                  ></div>
                   <Card className="overflow-hidden">
                     <CardHeader>
                       <CardTitle>{exp.role} - {exp.company}</CardTitle>

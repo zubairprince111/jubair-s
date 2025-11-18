@@ -16,7 +16,7 @@ const projects = {
       role: "AI Researcher",
       description: "KrishiBondhu AI is more than an app — it is a friend of every Bangladeshi farmer, standing beside you in your fields, guiding your hands, and listening to your worries. We understand that farming is more than work — it’s a way of life, a connection to the soil, and the heartbeat of our villages.",
       liveUrl: "https://krishibondhu-ai.vercel.app/",
-      githubUrl: "https://github.com/zubairprince111/pockets-bd"
+      githubUrl: "https://github.com/zubairprince111/KrishiBondhu-Ai"
     },
     {
       id: "glamora",

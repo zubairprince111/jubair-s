@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { Github, Linkedin, Twitter, Youtube, Instagram } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -138,21 +138,6 @@ export default function Contact() {
               <Button variant="outline" size="icon" asChild>
                 <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                   <Github />
-                </a>
-              </Button>
-              <Button variant="outline" size="icon" asChild>
-                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-                  <Youtube />
-                </a>
-              </Button>
-              <Button variant="outline" size="icon" asChild>
-                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-                  <Twitter />
-                </a>
-              </Button>
-               <Button variant="outline" size="icon" asChild>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                  <Instagram />
                 </a>
               </Button>
             </div>

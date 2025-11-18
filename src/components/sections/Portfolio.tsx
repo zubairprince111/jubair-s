@@ -43,24 +43,6 @@ const projects = {
       description: "Edited a compelling brand story video for a tech startup, increasing engagement by 40%.",
       liveUrl: "#",
     },
-  ],
-  content: [
-     {
-      id: "content-project-1",
-      title: "Social Media Campaign for Product Launch",
-      role: "Content & SMM",
-      description: "Managed the end-to-end content and social media strategy for a new product, resulting in a 200% increase in reach.",
-      liveUrl: "#",
-    },
-  ],
-  csr: [
-     {
-      id: "csr-project-1",
-      title: "Educational Drive 2023",
-      role: "Co-Founder / Lead",
-      description: "Organized and led a drive at Binnash Foundation to provide educational materials to 500+ underprivileged children.",
-      liveUrl: "#",
-    },
   ]
 };
 
@@ -136,27 +118,19 @@ export default function Portfolio() {
           </p>
         </div>
         <Tabs defaultValue="all" className="w-full">
-          <TabsList className="grid w-full grid-cols-2 sm:grid-cols-3 md:grid-cols-5 mb-8">
+          <TabsList className="grid w-full grid-cols-3 mb-8">
             <TabsTrigger value="all">All</TabsTrigger>
             <TabsTrigger value="ai">AI / Research</TabsTrigger>
             <TabsTrigger value="video">Video Editing</TabsTrigger>
-            <TabsTrigger value="content">Content & SMM</TabsTrigger>
-            <TabsTrigger value="csr">CSR</TabsTrigger>
           </TabsList>
           <TabsContent value="all">
-            <ProjectGrid projects={[...projects.ai, ...projects.video, ...projects.content, ...projects.csr]} />
+            <ProjectGrid projects={[...projects.ai, ...projects.video]} />
           </TabsContent>
           <TabsContent value="ai">
              <ProjectGrid projects={projects.ai} />
           </TabsContent>
           <TabsContent value="video">
              <ProjectGrid projects={projects.video} />
-          </TabsContent>
-          <TabsContent value="content">
-             <ProjectGrid projects={projects.content} />
-          </TabsContent>
-           <TabsContent value="csr">
-             <ProjectGrid projects={projects.csr} />
           </TabsContent>
         </Tabs>
       </div>

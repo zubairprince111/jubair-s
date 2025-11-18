@@ -10,20 +10,20 @@ const experiences = [
     description: "Support the planning and execution of the club’s communication and content strategy, assist in content creation, and manage social media platforms."
   },
   {
-    id: "exp2",
-    company: "Binnash Foundation",
-    role: "Co-Founder",
-    period: "October 2020 - Present",
-    location: "Bangladesh",
-    description: "Dedicated to fostering positive change and empowering communities. Focus on addressing societal challenges, promoting education, and supporting underprivileged groups."
-  },
-  {
     id: "exp3",
     company: "Anymotion Studio",
     role: "Content Developer",
     period: "August 2024 - May 2025",
     location: "Dhaka, Bangladesh",
     description: "Developed and managed content strategies, created high-quality content, and collaborated with marketing and design teams."
+  },
+  {
+    id: "exp2",
+    company: "Binnash Foundation",
+    role: "Co-Founder",
+    period: "October 2020 - Present",
+    location: "Bangladesh",
+    description: "Dedicated to fostering positive change and empowering communities. Focus on addressing societal challenges, promoting education, and supporting underprivileged groups."
   },
   {
     id: "exp4",
@@ -40,6 +40,22 @@ const experiences = [
     period: "September 2022 - November 2022",
     location: "Dhaka, Bangladesh",
     description: "Delivered customer support to English-speaking clients, ensuring high standards of service and issue resolution."
+  },
+  {
+    id: "exp6",
+    company: "Neways International Company Limited",
+    role: "Social Media Manager",
+    period: "June 2022 - August 2022",
+    location: "Dhaka, Bangladesh",
+    description: "Managed all company social media accounts, focusing on engagement and brand consistency. Developed and executed content strategies to enhance brand presence online."
+  },
+  {
+    id: "exp7",
+    company: "Neways International Company Limited",
+    role: "Creative Content Writer/Creator",
+    period: "March 2022 - May 2022",
+    location: "Dhaka, Bangladesh",
+    description: "Conceptualized and created engaging content for company social media channels. Collaborated with marketing and design teams to align content with broader campaigns."
   }
 ];
 
@@ -59,20 +75,15 @@ export default function Experience() {
           <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-0.5 bg-border hidden md:block" aria-hidden="true"></div>
           <div className="space-y-12">
             {experiences.map((exp, index) => (
-              <div key={exp.id} className="grid md:grid-cols-2 gap-8 items-start">
-                <div className={`md:text-right ${index % 2 === 0 ? 'md:order-1 pr-8' : 'md:order-2 pl-8'}`}>
+              <div key={exp.id} className="grid md:grid-cols-2 gap-0 items-start">
+                <div className={`flex flex-col ${index % 2 === 0 ? 'md:order-1 md:items-end md:text-right pr-8' : 'md:order-2 md:items-start pl-8'}`}>
                   <p className="font-semibold text-primary">{exp.period}</p>
                   <p className="text-muted-foreground">{exp.location}</p>
                 </div>
                 <div className={`relative ${index % 2 === 0 ? 'md:order-2' : 'md:order-1'}`}>
                   <div 
-                    className="hidden md:block absolute top-1.5 w-3 h-3 bg-primary rounded-full" 
+                    className="hidden md:block absolute top-1.5 w-3 h-3 bg-primary rounded-full left-1/2 -translate-x-1/2" 
                     aria-hidden="true" 
-                    style={{ 
-                      left: index % 2 === 0 ? '-2rem' : 'auto',
-                      right: index % 2 !== 0 ? '-2rem' : 'auto',
-                      transform: 'translateX(-50%)'
-                    }}
                   ></div>
                   <Card className="overflow-hidden">
                     <CardHeader>

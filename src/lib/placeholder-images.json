@@ -35,6 +35,12 @@
       "description": "Thumbnail for The Creative Sandbox project",
       "imageUrl": "https://drive.google.com/uc?export=view&id=1OswWYfbX0OFPth1QUzBzmVDBNkB6UEoj",
       "imageHint": "visual effects abstract"
+    },
+    {
+      "id": "binnash-logo",
+      "description": "Logo for the Binnash Foundation",
+      "imageUrl": "https://drive.google.com/uc?export=view&id=1nnrp3-zj1JlnUfwfvqS5LlFEbu-Krgr5",
+      "imageHint": "foundation logo"
     }
   ]
 }

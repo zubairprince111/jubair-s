@@ -71,19 +71,34 @@ export default function Experience() {
             My professional journey and key contributions.
           </p>
         </div>
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {experiences.map((exp) => (
-              <Card key={exp.id} className="flex flex-col overflow-hidden transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
-                <CardHeader>
-                  <CardTitle>{exp.role}</CardTitle>
-                  <p className="text-sm font-semibold text-primary">{exp.company}</p>
-                   <p className="text-xs text-muted-foreground">{exp.period} &middot; {exp.location}</p>
-                </CardHeader>
-                <CardContent className="flex-grow">
-                  <p className="text-sm text-foreground/80">{exp.description}</p>
-                </CardContent>
-              </Card>
+        <div className="relative">
+          <div className="absolute left-1/2 -translate-x-1/2 w-0.5 h-full bg-border" aria-hidden="true"></div>
+          <div className="space-y-12">
+            {experiences.map((exp, index) => (
+              <div
+                key={exp.id}
+                className={`relative flex items-start ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
+              >
+                <div className="flex-1 md:max-w-md">
+                  <div className={`text-center ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} `}>
+                    <h3 className="text-xl font-bold text-foreground">{exp.role}</h3>
+                    <p className="font-semibold text-primary">{exp.company}</p>
+                    <div className={`mt-2 ${index % 2 === 0 ? 'md:mr-10' : 'md:ml-10'}`}>
+                      <p className="text-sm text-muted-foreground">{exp.period}</p>
+                      <p className="text-sm text-muted-foreground">{exp.location}</p>
+                    </div>
+                  </div>
+                </div>
+                <div className={`hidden md:block mx-8`}>
+                </div>
+                <div className="flex-1 md:max-w-md">
+                  <div className={`p-6 rounded-lg border bg-card shadow-sm ${index % 2 === 0 ? 'md:ml-0' : 'md:mr-0'}`}>
+                    <p className="text-sm text-card-foreground/80">{exp.description}</p>
+                  </div>
+                </div>
+              </div>
             ))}
+          </div>
         </div>
       </div>
     </section>

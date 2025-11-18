@@ -4,7 +4,8 @@ import { Resend } from 'resend';
 import { z } from 'zod';
 
 const resendApiKey = process.env.RESEND_API_KEY;
-const yourEmail = process.env.YOUR_EMAIL;
+// Set your email address directly here
+const yourEmail = "jubairprince.cse@gmail.com";
 
 const emailSchema = z.object({
   name: z.string().min(2),
@@ -14,10 +15,10 @@ const emailSchema = z.object({
 });
 
 export async function POST(request: Request) {
-  if (!resendApiKey || !yourEmail) {
-    console.error('Missing environment variables: RESEND_API_KEY or YOUR_EMAIL');
+  if (!resendApiKey) {
+    console.error('Missing environment variable: RESEND_API_KEY');
     return NextResponse.json(
-      { message: 'Server configuration error. Unable to send email.' },
+      { message: 'Server configuration error. API key is missing.' },
       { status: 500 }
     );
   }

@@ -3,26 +3,38 @@
     {
       "id": "profile",
       "description": "Portrait of Abdullah Al Jubair Prince",
-      "imageUrl": "https://lh3.googleusercontent.com/d/1koVFs-qe5-4u3b8HRew0X0JdBpUv2_BR",
+      "imageUrl": "https://drive.google.com/uc?export=view&id=1koVFs-qe5-4u3b8HRew0X0JdBpUv2_BR",
       "imageHint": "man portrait"
     },
     {
-      "id": "experience1",
+      "id": "ai-project-1",
       "description": "Abstract visualization of pneumonia detection",
-      "imageUrl": "https://images.unsplash.com/photo-1706065638524-eb52e7165abf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpY2FsJTIwc2NhbnxlbnwwfHx8fDE3NjM0NzEwOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1758691462519-99076ad0d485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtZWRpY2FsJTIwc2NhbnxlbnwwfHx8fDE3NjM0NzEwOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "medical scan"
     },
     {
-      "id": "experience2",
+      "id": "ai-project-2",
       "description": "Abstract visualization of face recognition",
-      "imageUrl": "https://images.unsplash.com/photo-1623605931891-d5b95ee98459?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmYWNpYWwlMjByZWNvZ25pdGlvbnxlbnwwfHx8fDE3NjMzOTkyNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1619324786147-702fd4261b42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmYWNpYWwlMjByZWNvZ25pdGlvbnxlbnwwfHx8fDE3NjMzOTkyNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "facial recognition"
     },
     {
-      "id": "experience3",
-      "description": "Abstract visualization of a portfolio website",
-      "imageUrl": "https://images.unsplash.com/photo-1487338875411-8880f74114a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2ViJTIwZGVzaWdufGVufDB8fHx8MTc2MzQyNDI3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "web design"
+      "id": "video-project-1",
+      "description": "Thumbnail for a video project",
+      "imageUrl": "https://images.unsplash.com/photo-1612548403247-aa2873e9422d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx2aWRlbyUyMHByb2R1Y3Rpb258ZW58MHx8fHwxNzYzNDQ2MzAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "video production"
+    },
+    {
+      "id": "content-project-1",
+      "description": "Thumbnail for a content project",
+      "imageUrl": "https://images.unsplash.com/photo-1662699562994-9d156ad654f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3cml0aW5nJTIwYXJ0aWNsZXxlbnwwfHx8fDE3NjM0NTM5ODJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "writing article"
+    },
+    {
+      "id": "csr-project-1",
+      "description": "Image from a Binnash Foundation event",
+      "imageUrl": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb21tdW5pdHklMjBldmVudHxlbnwwfHx8fDE3NjMzOTM4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community event"
     }
   ]
 }

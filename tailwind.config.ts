@@ -14,6 +14,12 @@ export default {
         headline: ['Inter', 'sans-serif'],
         code: ['monospace'],
       },
+      backgroundImage: {
+        'dot-slate-300': "radial-gradient(circle, hsl(var(--border)) 1px, transparent 1px)",
+      },
+      backgroundSize: {
+        'dot-slate-300': "1rem 1rem",
+      },
       colors: {
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',

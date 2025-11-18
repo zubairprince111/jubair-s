@@ -1,36 +1,51 @@
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { cn } from '@/lib/utils';
+import { Button } from '@/components/ui/button';
+import Link from 'next/link';
 
 export default function Hero() {
   const profileImage = PlaceHolderImages.find(p => p.id === 'profile');
 
   return (
-    <section id="home" className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-32">
-      <div className="grid md:grid-cols-2 gap-12 items-center">
-        <div className="flex justify-center md:justify-start">
-          {profileImage && (
-            <Image
-              src={profileImage.imageUrl}
-              alt={profileImage.description}
-              data-ai-hint={profileImage.imageHint}
-              width={300}
-              height={300}
-              className="rounded-full object-cover border-4 border-primary/20 shadow-lg"
-              priority
-            />
-          )}
-        </div>
-        <div className="text-center md:text-left">
-          <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground">
-            Abdullah Al Jubair Prince
-          </h1>
-          <p className="mt-3 text-xl text-muted-foreground">
-            Aspiring AI Researcher, Video Editor, and Content Developer
-          </p>
-          <p className="mt-6 text-lg text-foreground/80">
-            I’m a tech-enthusiast with a strong foundation in Computer Science and Engineering and hands-on experience in content development, customer service and digital media. With a background in storytelling, video editing, public speaking and programming, I thrive at the intersection of creativity and technology.
-          </p>
+    <section id="home" className="relative overflow-hidden bg-background py-24 sm:py-32 lg:py-40">
+       <div className="absolute inset-0 -z-10 bg-dot-slate-300 [mask-image:radial-gradient(100%_100%_at_top_right,white,transparent)]"></div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="text-center lg:text-left">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tighter text-foreground">
+              Abdullah Al Jubair Prince
+            </h1>
+            <p className="mt-4 text-lg font-medium text-primary">
+              AI Researcher | Video Editor | Content Developer | Social Media Manager | Content Writer | CSR | Co-Founder at Binnash Foundation
+            </p>
+            <p className="mt-6 max-w-2xl mx-auto lg:mx-0 text-lg text-foreground/80">
+              A tech-enthusiast at the intersection of creativity and technology, passionate about leveraging AI and digital media to create impactful solutions and tell compelling stories.
+            </p>
+            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <Button size="lg" asChild>
+                <Link href="#portfolio">View Portfolio</Link>
+              </Button>
+              <Button size="lg" variant="secondary" asChild>
+                <Link href="#contact">Contact Me</Link>
+              </Button>
+            </div>
+          </div>
+          <div className="flex justify-center">
+            {profileImage && (
+              <div className="relative">
+                <div className="absolute -inset-2 bg-gradient-to-r from-primary to-secondary rounded-full blur-xl opacity-50"></div>
+                <Image
+                  src={profileImage.imageUrl}
+                  alt={profileImage.description}
+                  data-ai-hint={profileImage.imageHint}
+                  width={320}
+                  height={320}
+                  className="relative rounded-full object-cover border-4 border-card shadow-2xl"
+                  priority
+                />
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </section>

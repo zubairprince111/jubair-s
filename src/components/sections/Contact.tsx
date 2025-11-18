@@ -136,7 +136,7 @@ export default function Contact() {
                 </a>
               </Button>
               <Button variant="outline" size="icon" asChild>
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <a href="https://github.com/zubairprince111" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                   <Github />
                 </a>
               </Button>

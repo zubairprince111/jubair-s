@@ -25,6 +25,14 @@ const projects = {
       description: "An AI-powered beauty salon booking and management system.",
       liveUrl: "https://ai-salon-projectbyprince.vercel.app/",
       githubUrl: "https://github.com/zubairprince111/New-Ai-Integrated-updated-salon-project"
+    },
+    {
+      id: "pockets",
+      title: "POCKETS",
+      role: "Full Stack Developer",
+      description: "A simple cost management system for bachelors or students.",
+      liveUrl: "https://pockets-bd.vercel.app/",
+      githubUrl: "https://github.com/zubairprince111/pockets-bd"
     }
   ],
   video: [

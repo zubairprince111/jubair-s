@@ -11,21 +11,13 @@ import React from 'react';
 const projects = {
   ai: [
     {
-      id: "ai-project-1",
-      title: "Pneumonia Detection from Chest X-ray",
+      id: "krishibondhu-ai",
+      title: "KrishiBondhu Ai",
       role: "AI Researcher",
-      description: "Developed a deep learning model to detect pneumonia from chest X-ray images with high accuracy.",
-      liveUrl: "#",
-      githubUrl: "#"
-    },
-    {
-      id: "ai-project-2",
-      title: "Real-Time Face Recognition System",
-      role: "Developer",
-      description: "Built a real-time face recognition system using OpenCV and deep learning to identify and track faces.",
-      liveUrl: "#",
-      githubUrl: "#"
-    },
+      description: "KrishiBondhu AI is more than an app — it is a friend of every Bangladeshi farmer, standing beside you in your fields, guiding your hands, and listening to your worries. We understand that farming is more than work — it’s a way of life, a connection to the soil, and the heartbeat of our villages.",
+      liveUrl: "https://krishibondhu-ai.vercel.app/",
+      githubUrl: "https://github.com/zubairprince111/pockets-bd"
+    }
   ],
   video: [
      {

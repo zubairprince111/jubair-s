@@ -1,3 +1,4 @@
+
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { z } from 'zod';
@@ -11,7 +12,7 @@ const emailSchema = z.object({
   message: z.string().min(10),
 });
 
-const YOUR_EMAIL = 'jubairprince.cse@gmail.com';
+const YOUR_EMAIL = process.env.YOUR_EMAIL || 'jubairprince.cse@gmail.com';
 
 export async function POST(request: Request) {
   try {

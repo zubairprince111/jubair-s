@@ -37,11 +37,11 @@ const projects = {
   ],
   video: [
      {
-      id: "video-project-1",
-      title: "Corporate Brand Story",
+      id: "the-storyteller",
+      title: "The Storyteller",
       role: "Video Editor",
-      description: "Edited a compelling brand story video for a tech startup, increasing engagement by 40%.",
-      liveUrl: "#",
+      description: "Behind the Lens I turn moments into memories and outfits into statements. Specializing in wedding and fashion video editing, I create visuals that are not just seen, but felt. From moody, cinematic hues to high-energy cuts, my goal is to make every frame look its absolute best.\n\nSoftware I Use:\nDaVinci Resolve\nAdobe Premiere Pro\nCapCut",
+      liveUrl: "https://www.instagram.com/thezustudioo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
     },
   ]
 };
@@ -75,7 +75,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
              />
           </div>
         )}
-        <p className="text-sm text-foreground/80">{project.description}</p>
+        <p className="text-sm text-foreground/80 whitespace-pre-line">{project.description}</p>
       </CardContent>
       <CardFooter className="flex justify-start space-x-2">
         {project.liveUrl && (

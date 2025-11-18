@@ -79,20 +79,16 @@ export default function Experience() {
                 key={exp.id}
                 className={`relative flex items-start ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
               >
-                <div className="flex-1 md:max-w-md">
-                  <div className={`text-center ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'} `}>
+                <div className={`flex-1 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'}`}>
+                  <div className={`text-center ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
                     <h3 className="text-xl font-bold text-foreground">{exp.role}</h3>
                     <p className="font-semibold text-primary">{exp.company}</p>
-                    <div className={`mt-2 ${index % 2 === 0 ? 'md:mr-10' : 'md:ml-10'}`}>
-                      <p className="text-sm text-muted-foreground">{exp.period}</p>
-                      <p className="text-sm text-muted-foreground">{exp.location}</p>
-                    </div>
+                    <p className="text-sm text-muted-foreground mt-1">{exp.period}</p>
+                    <p className="text-sm text-muted-foreground">{exp.location}</p>
                   </div>
                 </div>
-                <div className={`hidden md:block mx-8`}>
-                </div>
-                <div className="flex-1 md:max-w-md">
-                  <div className={`p-6 rounded-lg border bg-card shadow-sm ${index % 2 === 0 ? 'md:ml-0' : 'md:mr-0'}`}>
+                <div className="flex-1">
+                  <div className={`p-6 rounded-lg border bg-card shadow-sm`}>
                     <p className="text-sm text-card-foreground/80">{exp.description}</p>
                   </div>
                 </div>

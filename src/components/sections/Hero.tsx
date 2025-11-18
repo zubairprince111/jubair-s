@@ -11,7 +11,7 @@ export default function Hero() {
        <div className="absolute inset-0 -z-10 bg-dot-slate-300 [mask-image:radial-gradient(100%_100%_at_top_right,white,transparent)]"></div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
-           <div className="flex justify-center">
+          <div className="flex justify-center lg:order-last">
             {profileImage && (
               <div className="relative">
                 <div className="absolute -inset-2 bg-gradient-to-r from-primary to-secondary rounded-full blur-xl opacity-50"></div>

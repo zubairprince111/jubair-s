@@ -71,23 +71,23 @@ export default function Experience() {
             My professional journey and key contributions.
           </p>
         </div>
-        <div className="relative">
-          <div className="absolute left-1/2 -translate-x-1/2 w-0.5 h-full bg-border" aria-hidden="true"></div>
+        <div className="relative md:pl-8">
+          <div className="absolute left-4 md:left-1/2 w-0.5 h-full bg-border -translate-x-1/2" aria-hidden="true"></div>
           <div className="space-y-12">
             {experiences.map((exp, index) => (
               <div
                 key={exp.id}
-                className={`relative flex items-center ${index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}
+                className="relative flex items-start md:items-center flex-col md:flex-row"
               >
-                <div className={`flex-1 ${index % 2 === 0 ? 'md:pr-8' : 'md:pl-8'}`}>
-                  <div className={`text-center ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
-                    <p className="text-sm text-muted-foreground mt-1">{exp.period}</p>
-                    <p className="text-sm text-muted-foreground">{exp.location}</p>
-                  </div>
+                <div className="flex-1 md:text-right md:pr-8 mb-4 md:mb-0 order-2 md:order-1">
+                   <p className="text-sm text-muted-foreground mt-1">{exp.period}</p>
+                   <p className="text-sm text-muted-foreground">{exp.location}</p>
                 </div>
-                 <div className="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-primary rounded-full border-4 border-background"></div>
-                <div className="flex-1">
-                  <div className={`p-6 rounded-lg border bg-card shadow-sm`}>
+
+                <div className="absolute left-4 md:left-1/2 top-1 w-4 h-4 bg-primary rounded-full border-4 border-background -translate-x-1/2"></div>
+                
+                <div className="flex-1 pl-10 md:pl-8 order-1 md:order-2 w-full">
+                  <div className="p-6 rounded-lg border bg-card shadow-sm">
                     <h3 className="text-xl font-bold text-foreground">{exp.role}</h3>
                     <p className="font-semibold text-primary">{exp.company}</p>
                     <p className="mt-2 text-sm text-card-foreground/80">{exp.description}</p>

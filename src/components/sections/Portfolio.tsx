@@ -134,7 +134,7 @@ export default function Portfolio() {
           </p>
         </div>
         <Tabs defaultValue="all" className="w-full">
-          <TabsList className="grid w-full grid-cols-3 mb-8">
+          <TabsList className="grid w-full grid-cols-1 sm:grid-cols-3 sm:w-auto sm:mx-auto mb-8">
             <TabsTrigger value="all">All</TabsTrigger>
             <TabsTrigger value="ai">AI / Research</TabsTrigger>
             <TabsTrigger value="video">Video Editing</TabsTrigger>

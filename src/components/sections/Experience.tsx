@@ -71,28 +71,19 @@ export default function Experience() {
             My professional journey and key contributions.
           </p>
         </div>
-        <div className="relative">
-          <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-0.5 bg-border hidden md:block" aria-hidden="true"></div>
-          <div className="space-y-8">
-            {experiences.map((exp, index) => (
-              <div key={exp.id} className="grid md:grid-cols-2 gap-8 items-start">
-                <div className={`flex flex-col ${index % 2 === 0 ? 'md:order-1 md:items-end md:text-right' : 'md:order-2 md:items-start'}`}>
-                  <p className="font-semibold text-primary">{exp.period}</p>
-                  <p className="text-muted-foreground">{exp.location}</p>
-                </div>
-                <div className={`relative ${index % 2 === 0 ? 'md:order-2' : 'md:order-1'}`}>
-                  <Card className="overflow-hidden">
-                    <CardHeader>
-                      <CardTitle>{exp.role} - {exp.company}</CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                      <CardDescription>{exp.description}</CardDescription>
-                    </CardContent>
-                  </Card>
-                </div>
-              </div>
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {experiences.map((exp) => (
+              <Card key={exp.id} className="flex flex-col overflow-hidden transition-transform duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
+                <CardHeader>
+                  <CardTitle>{exp.role}</CardTitle>
+                  <p className="text-sm font-semibold text-primary">{exp.company}</p>
+                   <p className="text-xs text-muted-foreground">{exp.period} &middot; {exp.location}</p>
+                </CardHeader>
+                <CardContent className="flex-grow">
+                  <CardDescription>{exp.description}</CardDescription>
+                </CardContent>
+              </Card>
             ))}
-          </div>
         </div>
       </div>
     </section>

@@ -43,6 +43,13 @@ const projects = {
       description: "Behind the Lens I turn moments into memories and outfits into statements. Specializing in wedding and fashion video editing, I create visuals that are not just seen, but felt. From moody, cinematic hues to high-energy cuts, my goal is to make every frame look its absolute best.\n\nSoftware I Use:\nDaVinci Resolve\nAdobe Premiere Pro\nCapCut",
       liveUrl: "https://www.instagram.com/thezustudioo?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
     },
+    {
+      id: "creative-sandbox",
+      title: "The Creative Sandbox",
+      role: "Video Editor",
+      description: "Where I experiment with new styles, VFX, and visual storytelling",
+      liveUrl: "https://drive.google.com/file/d/1tLTp9bokKP8qpgraxaBaNGVZjSAda6Ht/view?usp=drive_link",
+    }
   ]
 };
 

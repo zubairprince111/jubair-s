@@ -22,7 +22,7 @@ const projects = {
       id: "glamora",
       title: "Glamora",
       role: "AI Developer",
-      description: "An AI-powered beauty salon booking and management system.",
+      description: "An AI-powered beauty salon booking and management system, designed to streamline appointment scheduling and enhance the customer experience.",
       liveUrl: "https://ai-salon-projectbyprince.vercel.app/",
       githubUrl: "https://github.com/zubairprince111/New-Ai-Integrated-updated-salon-project"
     },
@@ -30,7 +30,7 @@ const projects = {
       id: "pockets",
       title: "POCKETS",
       role: "Full Stack Developer",
-      description: "A simple cost management system for bachelors or students.",
+      description: "A simple and intuitive cost management system designed for bachelors or students to easily track expenses and manage their budgets.",
       liveUrl: "https://pockets-bd.vercel.app/",
       githubUrl: "https://github.com/zubairprince111/pockets-bd"
     }

@@ -30,7 +30,7 @@ export default function Foundation() {
             </p>
             <div className="mt-6">
               <Button asChild variant="secondary">
-                <Link href="#" target="_blank" rel="noopener noreferrer">Learn More</Link>
+                <Link href="https://www.facebook.com/binnashfoundation/" target="_blank" rel="noopener noreferrer">Learn More</Link>
               </Button>
             </div>
           </div>
